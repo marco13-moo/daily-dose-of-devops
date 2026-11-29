@@ -279,6 +279,10 @@
     {
       "topic": "Multi-cluster Kubernetes: during cluster upgrades",
       "category": "kubernetes"
+    },
+    {
+      "topic": "Artifact provenance: at scale",
+      "category": "security"
     }
   ]
 }
