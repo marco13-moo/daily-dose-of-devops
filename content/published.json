@@ -283,6 +283,10 @@
     {
       "topic": "Artifact provenance: at scale",
       "category": "security"
+    },
+    {
+      "topic": "Error budget: for microservice ecosystems",
+      "category": "observability"
     }
   ]
 }
