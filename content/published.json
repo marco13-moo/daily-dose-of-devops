@@ -287,6 +287,10 @@
     {
       "topic": "Error budget: for microservice ecosystems",
       "category": "observability"
+    },
+    {
+      "topic": "Kubernetes architecture: for security-critical workloads",
+      "category": "kubernetes"
     }
   ]
 }
