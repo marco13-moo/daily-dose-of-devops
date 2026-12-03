@@ -291,6 +291,10 @@
     {
       "topic": "Kubernetes architecture: for security-critical workloads",
       "category": "kubernetes"
+    },
+    {
+      "topic": "Identity and access: for multi-account estates",
+      "category": "security"
     }
   ]
 }
