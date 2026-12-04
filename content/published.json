@@ -295,6 +295,10 @@
     {
       "topic": "Identity and access: for multi-account estates",
       "category": "security"
+    },
+    {
+      "topic": "Observability strategy: with distributed teams",
+      "category": "observability"
     }
   ]
 }
