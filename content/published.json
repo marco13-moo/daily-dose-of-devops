@@ -299,6 +299,10 @@
     {
       "topic": "Observability strategy: with distributed teams",
       "category": "observability"
+    },
+    {
+      "topic": "Internal developer platform: for platform product teams",
+      "category": "platform-engineering"
     }
   ]
 }
