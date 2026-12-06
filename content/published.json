@@ -303,6 +303,10 @@
     {
       "topic": "Internal developer platform: for platform product teams",
       "category": "platform-engineering"
+    },
+    {
+      "topic": "Kubernetes networking: for microservice platforms",
+      "category": "kubernetes"
     }
   ]
 }
