@@ -307,6 +307,10 @@
     {
       "topic": "Kubernetes networking: for microservice platforms",
       "category": "kubernetes"
+    },
+    {
+      "topic": "Workload identity: for GitOps workflows",
+      "category": "security"
     }
   ]
 }
