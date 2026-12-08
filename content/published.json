@@ -311,6 +311,10 @@
     {
       "topic": "Workload identity: for GitOps workflows",
       "category": "security"
+    },
+    {
+      "topic": "Telemetry design: for multi-service architectures",
+      "category": "observability"
     }
   ]
 }
