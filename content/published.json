@@ -315,6 +315,10 @@
     {
       "topic": "Telemetry design: for multi-service architectures",
       "category": "observability"
+    },
+    {
+      "topic": "Golden path: for legacy modernization programs",
+      "category": "platform-engineering"
     }
   ]
 }
