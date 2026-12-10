@@ -319,6 +319,10 @@
     {
       "topic": "Golden path: for legacy modernization programs",
       "category": "platform-engineering"
+    },
+    {
+      "topic": "Kubernetes scheduling: for enterprise Kubernetes operations",
+      "category": "kubernetes"
     }
   ]
 }
