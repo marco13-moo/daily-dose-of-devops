@@ -327,6 +327,10 @@
     {
       "topic": "OpenTelemetry: at scale",
       "category": "observability"
+    },
+    {
+      "topic": "Metrics management: for regulated organizations",
+      "category": "observability"
     }
   ]
 }
