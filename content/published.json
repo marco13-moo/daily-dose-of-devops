@@ -323,6 +323,10 @@
     {
       "topic": "Kubernetes scheduling: for enterprise Kubernetes operations",
       "category": "kubernetes"
+    },
+    {
+      "topic": "OpenTelemetry: at scale",
+      "category": "observability"
     }
   ]
 }
