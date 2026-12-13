@@ -331,6 +331,10 @@
     {
       "topic": "Metrics management: for regulated organizations",
       "category": "observability"
+    },
+    {
+      "topic": "Developer portal: across dev, test, and production",
+      "category": "platform-engineering"
     }
   ]
 }
