@@ -339,6 +339,10 @@
     {
       "topic": "Policy as code: for enterprise architecture teams",
       "category": "security"
+    },
+    {
+      "topic": "Trace analysis: for SRE teams",
+      "category": "observability"
     }
   ]
 }
