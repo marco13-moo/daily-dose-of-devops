@@ -343,6 +343,10 @@
     {
       "topic": "Trace analysis: for SRE teams",
       "category": "observability"
+    },
+    {
+      "topic": "Log pipeline: for cloud-native workloads",
+      "category": "observability"
     }
   ]
 }
