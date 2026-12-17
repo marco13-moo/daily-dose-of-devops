@@ -347,6 +347,10 @@
     {
       "topic": "Log pipeline: for cloud-native workloads",
       "category": "observability"
+    },
+    {
+      "topic": "Self-service platform: for global engineering organizations",
+      "category": "platform-engineering"
     }
   ]
 }
