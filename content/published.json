@@ -351,6 +351,10 @@
     {
       "topic": "Self-service platform: for global engineering organizations",
       "category": "platform-engineering"
+    },
+    {
+      "topic": "Kubernetes autoscaling: for platform engineering teams",
+      "category": "kubernetes"
     }
   ]
 }
