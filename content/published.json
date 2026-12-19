@@ -355,6 +355,10 @@
     {
       "topic": "Kubernetes autoscaling: for platform engineering teams",
       "category": "kubernetes"
+    },
+    {
+      "topic": "Secrets management: for secure release promotion",
+      "category": "security"
     }
   ]
 }
