@@ -359,6 +359,10 @@
     {
       "topic": "Secrets management: for secure release promotion",
       "category": "security"
+    },
+    {
+      "topic": "SLO design: for enterprise production systems",
+      "category": "observability"
     }
   ]
 }
