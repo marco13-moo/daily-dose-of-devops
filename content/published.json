@@ -363,6 +363,10 @@
     {
       "topic": "SLO design: for enterprise production systems",
       "category": "observability"
+    },
+    {
+      "topic": "Platform capability: with strong compliance requirements",
+      "category": "platform-engineering"
     }
   ]
 }
