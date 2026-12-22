@@ -367,6 +367,10 @@
     {
       "topic": "Platform capability: with strong compliance requirements",
       "category": "platform-engineering"
+    },
+    {
+      "topic": "Kubernetes security: for multi-cloud environments",
+      "category": "kubernetes"
     }
   ]
 }
