@@ -375,6 +375,10 @@
     {
       "topic": "Zero trust: with strong audit requirements",
       "category": "security"
+    },
+    {
+      "topic": "SLI definition: for platform engineering teams",
+      "category": "observability"
     }
   ]
 }
