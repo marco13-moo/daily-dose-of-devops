@@ -379,6 +379,10 @@
     {
       "topic": "SLI definition: for platform engineering teams",
       "category": "observability"
+    },
+    {
+      "topic": "Platform governance: at scale",
+      "category": "platform-engineering"
     }
   ]
 }
