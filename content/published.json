@@ -383,6 +383,10 @@
     {
       "topic": "Platform governance: at scale",
       "category": "platform-engineering"
+    },
+    {
+      "topic": "Cluster lifecycle: for secure developer workloads",
+      "category": "kubernetes"
     }
   ]
 }
