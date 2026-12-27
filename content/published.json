@@ -387,6 +387,10 @@
     {
       "topic": "Cluster lifecycle: for secure developer workloads",
       "category": "kubernetes"
+    },
+    {
+      "topic": "Supply chain security: across dev, test, and prod",
+      "category": "security"
     }
   ]
 }
