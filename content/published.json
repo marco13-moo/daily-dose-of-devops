@@ -391,6 +391,10 @@
     {
       "topic": "Supply chain security: across dev, test, and prod",
       "category": "security"
+    },
+    {
+      "topic": "SLI definition: for enterprise teams",
+      "category": "observability"
     }
   ]
 }
