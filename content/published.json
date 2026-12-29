@@ -395,6 +395,10 @@
     {
       "topic": "SLI definition: for enterprise teams",
       "category": "observability"
+    },
+    {
+      "topic": "Developer experience: for platform reliability goals",
+      "category": "platform-engineering"
     }
   ]
 }
