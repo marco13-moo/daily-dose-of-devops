@@ -403,6 +403,10 @@
     {
       "topic": "Kubernetes storage: for resilient workloads",
       "category": "kubernetes"
+    },
+    {
+      "topic": "Container security: for identity-driven access",
+      "category": "security"
     }
   ]
 }
