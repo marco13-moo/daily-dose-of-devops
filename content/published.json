@@ -407,6 +407,10 @@
     {
       "topic": "Container security: for identity-driven access",
       "category": "security"
+    },
+    {
+      "topic": "Error budget: for incident command centers",
+      "category": "observability"
     }
   ]
 }
