@@ -411,6 +411,10 @@
     {
       "topic": "Error budget: for incident command centers",
       "category": "observability"
+    },
+    {
+      "topic": "Engineering enablement: for low-ops teams",
+      "category": "platform-engineering"
     }
   ]
 }
